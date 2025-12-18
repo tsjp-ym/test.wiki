@@ -6,4 +6,7 @@ Welcome to the test wiki!
       A-->C;
       B-->D;
       C-->D;
+
+click A https://github.blog/developer-skills/github/include-diagrams-markdown-files-mermaid/
+
 ```
